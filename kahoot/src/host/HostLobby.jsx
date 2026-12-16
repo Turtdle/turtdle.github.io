@@ -69,7 +69,7 @@ export default function HostLobby({ snapshot, code, quiz, actions, onNewQuiz }) 
 
       <div className="lobby-foot">
         <p className="quiz-meta">
-          <strong>{quiz.name}</strong> · {snapshot.questionCount} questions
+          <strong>{quiz.name}</strong> · {snapshot.questionCount} question{snapshot.questionCount === 1 ? '' : 's'}
           {quiz.problems.length > 0 && ` · ${quiz.problems.length} row${quiz.problems.length === 1 ? '' : 's'} skipped`}
           <button className="link-btn" onClick={onNewQuiz}>
             Change quiz
